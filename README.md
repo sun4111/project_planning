@@ -1,3 +1,8 @@
 # project_planning
 
-uploading players.csv and sessions.csv
+uploading needed files
+
+loading needed packages and reading the files
+
+creating a dataset that contains subscribe, played_hours, and the group each row is based on played_hours
+
