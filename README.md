@@ -12,3 +12,6 @@ creating a dataset that contains subscribe, experoence, and the group each row i
 
 making a bar graph that shows the proportion of people who subscribed in each hours played group
 
+making a bar graph that shows the proportion of people who subscribed in each age group
+
+making a bar graph that shows the proportion of people who subscribed in each experience group
